@@ -47,7 +47,7 @@ If any input has invalid input or negative numbers , another SnackBar will appea
 
 # 5.Authorship Note with signature
 
-![signature](assets/images/mysign.jpg)
+faizlyana
  _________________________________
 (NUR FAIZLYANA BINTI MOHD KAMARUL ARIFFIN 300442)
 
